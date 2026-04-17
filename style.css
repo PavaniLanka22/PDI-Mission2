@@ -1,0 +1,69 @@
+body{
+    font-family:'Times New Roman', Times, serif;
+    background:#f4f6f9;
+    margin:0;
+    padding:20px;
+}
+
+.overall{
+    text-align: center;
+    max-width:650px;
+    margin:auto;
+    background:#c9e7f4;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+input, select{
+    width:96.5%;
+    padding:10px;
+    margin:8px 0;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+button{
+    background:#4f46e5;
+    color:#fff;
+    border:none;
+    cursor:pointer;
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border-radius:6px;
+}
+
+button:hover{
+    background:#4338ca;
+}
+
+.summary{
+    margin-top:15px;
+    padding:10px;
+    background:#f3f4f6;
+    border-radius:6px;
+}
+
+.expense-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#eef2ff;
+    padding:8px;
+    margin-top:5px;
+    border-radius:6px;
+}
+
+.expense-item i{
+    cursor:pointer;
+    color:red;
+}
+
+canvas{
+    margin-top:20px;
+}
+
+select{
+    width: 100%;
+}
